@@ -1,0 +1,32 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0; padding: 0;
+  display: flex; justify-content: center; align-items: center;
+  height: 100vh;
+}
+.chat-container {
+  width: 400px; background: #fff; border-radius: 10px;
+  overflow: hidden; box-shadow: 0 0 10px rgba(0,0,0,.1);
+  display: flex; flex-direction: column;
+}
+.chat-box {
+  padding: 20px; height: 300px; overflow-y: auto; flex-grow: 1;
+  background: #e9ecef;
+}
+.messages { display: flex; flex-direction: column; }
+.message {
+  margin-bottom: 10px; padding: 10px; border-radius: 10px; max-width: 80%;
+}
+.message.user { background: #007bff; color: #fff; align-self: flex-end; }
+.message.bot  { background: #6c757d; color: #fff; align-self: flex-start; }
+.input-container { display: flex; padding: 10px; background: #f8f9fa; }
+#userInput {
+  flex-grow: 1; padding: 10px; border: 1px solid #ced4da; border-radius: 5px; font-size: 16px;
+}
+#sendBtn {
+  padding: 10px 20px; background: #007bff; color: #fff;
+  border: none; border-radius: 5px; margin-left: 10px; cursor: pointer;
+}
+#sendBtn:hover { background: #0056b3; }
+

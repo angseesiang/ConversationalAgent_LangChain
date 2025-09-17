@@ -1,0 +1,9 @@
+flask
+langchain>=0.2.14
+langchain-huggingface
+langchain-community
+transformers>=4.44
+accelerate>=0.34
+torch
+sentencepiece
+
